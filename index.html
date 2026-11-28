@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>KAMPUSAI – Smart Student Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LANDING -->
+    <div id="v-landing">
+        <div class="nav">
+            <div class="logo"><i>✦</i>KAMPUSAI</div>
+            <div class="row"><button class="btn o sm" data-go="auth" data-mode="login">Masuk</button><button
+                    class="btn sm" data-go="auth" data-mode="register">Daftar Gratis</button></div>
+        </div>
+        <div class="hero"><span class="pill">✦ Didukung Artificial Intelligence</span>
+            <h1>Asisten pintar untuk seluruh hidup kampusmu.</h1>
+            <p>Belajar, atur jadwal, ngoding, kelola uang, dan susun dokumen—semua dalam satu platform yang cepat dan
+                nyaman.</p><button class="btn" style="padding:14px 28px;font-size:16px" data-go="auth"
+                data-mode="register">Mulai Sekarang →</button> <button class="btn o"
+                style="padding:14px 22px;color:#fff;border-color:#34507f" data-demo>Coba Demo</button>
+        </div>
+        <div class="sec">
+            <h2 style="text-align:center;font-size:30px;margin-bottom:6px">Semua yang mahasiswa butuhkan</h2>
+            <p class="mut" style="text-align:center;margin:0 0 28px">Lima fitur utama, satu akun.</p>
+            <div class="grid g4">
+                <div class="card">
+                    <div class="ico">💬</div>
+                    <h3>AI Chatbot</h3>
+                    <p class="mut">Tanya apa saja, minta penjelasan materi, dan rangkum dokumen.</p>
+                </div>
+                <div class="card">
+                    <div class="ico">🗓️</div>
+                    <h3>Study Planner</h3>
+                    <p class="mut">Jadwal kuliah, tugas, deadline, dan kalender terpadu.</p>
+                </div>
+                <div class="card">
+                    <div class="ico">💻</div>
+                    <h3>AI Coding Assistant</h3>
+                    <p class="mut">Tulis, pahami, dan perbaiki kode Python dan bahasa lainnya.</p>
+                </div>
+                <div class="card">
+                    <div class="ico">💰</div>
+                    <h3>Finance Tracker</h3>
+                    <p class="mut">Catat pemasukan, pengeluaran, dan anggaran bulanan.</p>
+                </div>
+                <div class="card">
+                    <div class="ico">📄</div>
+                    <h3>Document Assistant</h3>
+                    <p class="mut">Bantu susun makalah, kerangka PPT, dan analisis teks.</p>
+                </div>
+            </div>
+        </div>
+        <div style="text-align:center;padding:30px;color:var(--mut);border-top:1px solid var(--bd)">© 2026 KAMPUSAI –
+            Smart Student Assistant · Prototype</div>
+    </div>
+
+    <!-- AUTH -->
+    <div id="v-auth" class="auth hide">
+        <div class="card">
+            <div class="logo"><i>✦</i>KAMPUSAI</div>
+            <div class="tabs"><button data-mode="login" id="t-login">Masuk</button><button data-mode="register"
+                    id="t-register">Daftar</button></div>
+            <div id="f-name"><label>Nama lengkap</label><input id="a-name" placeholder="Rani Pratama"></div>
+            <label>Email kampus</label><input id="a-email" type="email" placeholder="rani@kampus.ac.id">
+            <label>Kata sandi</label><input id="a-pass" type="password" placeholder="••••••••">
+            <button class="btn" style="width:100%;margin-top:18px" id="a-go">Lanjut</button>
+            <p class="mut" style="font-size:13px;text-align:center;margin:12px 0 0">Prototype: isi bebas atau <a
+                    href="#" data-demo style="color:var(--pri)">masuk dengan akun demo</a></p>
+            <p style="text-align:center;margin:8px 0 0"><a href="#landing" style="font-size:13px;color:var(--mut)">←
+                    Kembali</a></p>
+        </div>
+    </div>
+
+    <!-- APP -->
+    <div id="v-app" class="app hide">
+        <nav class="side" id="side"></nav>
+        <main class="main">
+            <div class="top">
+                <div>
+                    <h2 id="ptitle"></h2>
+                    <div class="mut" id="psub"></div>
+                </div>
+                <div class="row"><button class="btn o sm" id="theme" title="Dark mode">🌓</button><button
+                        class="btn g sm" data-r="profile" id="chip"></button></div>
+            </div>
+            <div id="page"></div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
